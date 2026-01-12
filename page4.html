@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <head>
+  <title>OBMC LP</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"; rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="styles.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href='https://fonts.googleapis.com/css?family=Average Sans' rel='stylesheet'>
+  <link href='https://fonts.googleapis.com/css?family=Google Sans' rel='stylesheet'>
+  <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+  <link href='https://fonts.googleapis.com/css?family=Alatsi' rel='stylesheet'>
+<style>
+  body{
+    height: 1800px;
+    background-color:#F5E4B0;
+    font-family:'Alatsi';
+    overflow: auto;
+  }
+
+  .header{
+    background-image: url("hh.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+
+
+  .navbar{
+    position: sticky;
+    top: 0;
+    border-bottom: 5px solid #1E5E64;
+  }
+
+  .navbar-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+
+  }
+
+  .enr{
+    background-color: #fe87269d;
+    color: white;
+  }
+
+  .enr:hover{
+    background-color: #FE8826;
+    color: white;
+  }
+
+  .home:hover{
+    background-color: #1E5E64;
+    color: white;
+  }
+  .home{
+    background-color: #1e5e648d;
+    color: white;
+  }
+
+  .academics{
+    background-color: #92d3be95;
+    color: white;
+  }
+  .academics:hover{
+    background-color: #92d3be;
+    color: white;
+  }
+
+  .contact{
+    background-color: #c42d3290;
+    color: white;
+  }
+
+  .contact:hover{
+    background-color: #C42D32;
+    color: white;
+  }
+
+
+  .active {
+    background-color: #C42D32;
+    color: white;
+  }
+
+  .fl{
+    font-size: 30px;
+  }
+
+  .footer{
+    position: relative;
+    top: 300px;
+  }
+
+  .con{
+    background-image: url("bg1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+
+
+</style>
+</head>
+</body> 
+
+<!--NAVBAR-->
+<div class="container-fluid header" style="height: 470px;">
+</div>
+
+<nav class="navbar navbar-expand-sm navbar-dark" style="background-color:#F5E4B0; z-index: 2;">
+    <div class="container-fluid">
+        <a class="navbar-brand" style="width: 250px;" href="index.html"><img src="navnav.png" alt="logo" width="auto" height="70px" style="position: relative; ;"></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar" style=" color: white; ">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="myNavbar">
+        <ul class="navbar-nav d-flex ms-auto justify-content-end">
+          <li class="nav-item m-1">
+            <a class="nav-link home" href="index.html" target="_self"><i class="fa fa-fw fa-home"></i>Home</a>
+          </li>
+          <li class="nav-item m-1">
+            <a class="nav-link academics" href="p.html"><i class="fa fa-fw fa-edit"></i>Programs</a>
+          </li>
+          <li class="nav-item m-1">
+            <a class="nav-link enr" href="page3.html"><i class="fa fa-fw fa-envelope"></i>Enrollment</a>
+          </li>
+          <li class="nav-item m-1">
+            <a class="nav-link contact active" href="page4.html"><i class="fa fa-fw fa-comment"></i>Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+</nav>
+<!--NAVBAR-->
+
+<!--TABLE-->
+<div class="container-fluid con" style="height: 400px; width: 100%; border-bottom: 10px solid #1E5E64;">
+  <div class="container">
+    <div class="row d-flex ms-auto justify-content-center">
+      <div style="margin: 80px; color: white; font-size: 50px; text-align: center; font-weight: light;">
+        <h1 style="font-size: 50px;"><Img src="ca.png" width="70px" width="70px">OBMC Contact</h1>
+        <p style="font-size: 15px;">Fill out the form for inquiries</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-sm">
+    <div class="row">
+        <div class="col-md-6" style="  width: 100%;padding: 30px;color: white;">
+            <div style="padding: 10px; font-size:30px; background-color: #C42D32; margin: 20px; text-align: center;">
+                <h1 class="fs-3 fs-md-2">School Office Hours</h1>
+            </div>
+            <table class="table table-danger table-striped table-hover" style="text-align: center;" >
+            <thead>
+                <tr class="table table-danger" >
+                    <th scope="col">Day</th>
+                    <th scope="col">Office hours</th>
+                    <th scope="col">Department</th>
+                </tr>
+            </thead>
+                <tbody>
+                <tr>
+                    <td scope="row">Monday</td>
+                    <td>8am-4pm</td>
+                    <td>Registrar's Office</td>
+                </tr>
+                <tr>
+                    <td scope="row">Tuesday</td>
+                    <td>8am-4pm</td>
+                    <td>Accounting Office</td>
+                </tr>
+                <tr>
+                    <td scope="row">Wednesday</td>
+                    <td>8am-4pm</td>
+                    <td>Guidance Office</td>
+                </tr>
+                <tr>
+                    <td scope="row">Thursday</td>
+                    <td>8am-4pm</td>
+                    <td>Principal's Office</td>
+                </tr>
+                <tr>
+                    <td scope="row">Friday</td>
+                    <td>8am-3pm</td>
+                    <td>Admin's Office</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="col-sm" style="width: 100%;">
+            <form class="needs-validation" style="background-color: white; padding: 20px; border-radius: 20px; border-top: 10px solid #C42D32;">
+                <h2>Contact Us</h2>
+<!--NAME-->
+                <div class="mb-3 mt-3">
+                    <label>Full Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter Full Name" name="FNM" required>
+                </div>
+<!--EMAIL-->
+                <div class="mb-3 mt-3">
+                    <label form="email">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="student@example.com" name="email" required>
+                </div>
+<!--Campus-->
+                <div class="mb-3">
+                    <label class="form-label">Campus</label>
+                    <select class="form-select" id="GL" placeholder="Select..." required>
+                        <option>Las Pinas Campus</option>
+                        <option>Angeles Campus</mark></option>
+                        <option>Sta. Ana Campus</option>
+                        <option>Greenhills Campus</option>
+                        <option>Fairview Campus</option>
+                    </select>
+                </div>
+<!--MESSAGE-->
+                <div class="container form-check mb-3 ">
+                    <p>Message</p>
+                    <textarea id="mm" name="Message" rows="4" cols="50" style=" width: 100%;" required>Type your message here</textarea>
+                    <br>
+                </div>
+<!--SUBMIT-->
+                <div class="d-flex ms-auto justify-content-center">
+                  <button type="submit" class="btn btn-danger" style="width: 350px;">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<!--END_FORM-->
+
+<!--FOOTER-->
+<div class="footer">
+  <div class="container">
+    <div class="row" >
+      <div class="col-md-6">
+        <img class="img" src="ca.png" width="200px" height="auto" style="display: block; margin-left: auto; margin-right: auto;">
+      </div>
+      <div class="col-md-3" style="line-height: 1.8; padding: 20px;">
+        <h3>Location</h3>
+        <a href="_self">Angeles City, Pampanga</a><br>
+        <a href="_self">Fairview, Quezon City</a><br>
+        <a href="_self">Greenhills, San JuanCity</a><br>
+        <a href="_self">B.F. homes, Las Pinas City</a><br>
+        <a href="_self">Sta. Ana, Manila City</a><br>
+      </div>
+      <div class="col-md-3" style="padding: 20px ;">
+        <h3>Contacts</h3>
+        <a href="_self">+63 2 8722 9720 to 26</a><br>
+        <a href="_self">info@obmontessori.edu.ph</a>
+      </div>
+    </div>
+  </div> 
+  <div class="container-fluid" style=" text-align: center;position: relative; top: 150px; background-color: #1E5E64; height: 150px; width: 100%;">
+    <div class="row" style="font-size: 20px; padding: 20px; color: white;">
+      <div class="col-md-6">
+        <h3>NPC Seal of Registration. 1 Privacy Policy</h3>
+      </div>
+      <div class="col-md-6">
+        <h4>@2025 O.B. Montessori Center. All Rights Reserved.</h4>
+      </div>
+    </div>
+  </div> 
+</div>
+
+
+
+
+
+
+
+</body>
+</html>
